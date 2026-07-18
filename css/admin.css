@@ -1,0 +1,47 @@
+body{
+
+    background-color: #f5f5f5;
+    transition: 0.4s;
+
+}
+
+.dark-mode{
+
+    background-color: #121212;
+    color: white;
+
+}
+
+.dark-mode .card{
+
+    background-color: #1e1e1e;
+    color: white;
+
+}
+
+.dark-mode table{
+
+    color: white;
+
+}
+
+.dark-mode .table{
+
+    color: white;
+
+}
+
+.dark-mode input,
+.dark-mode select{
+
+    background-color: #2b2b2b;
+    color: white;
+    border: 1px solid #555;
+
+}
+
+.dark-mode .navbar{
+
+    background-color: black !important;
+
+}
